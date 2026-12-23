@@ -2,9 +2,9 @@
 
 ## Student Information
 
-**Name:** Ayyan Naseer
+**Name:** Muhammad Ayyan Naseer
 
-**Roll Number:** Muhammad Ayyan Naseer
+**Roll Number:** 2026-CE-119
 
 **Course:** Applications of Information and Communication Technologies (AICT)
 
