@@ -23,37 +23,46 @@ This repository contains all my AICT lab tasks, assignments, and practical work 
 ## Lab Tasks
 
 ### Lab 01
+
 Microsoft word
 
 ### Lab 02
+
 Microsoft excel (i)
 
 ### Lab 03
+
 Microsoft excel (ii)
 
 ### Lab 04
+
 Snap (i)
 
 ### Lab 05
+
 Snap (ii)
 
 ### Lab 06
+
 Snap (iii)
 
 ### Lab 07
+
 Snap (iv)
 
 ### Lab 08
+
 Snap (v)
 
-## Tools & Technologies
+## Tools \& Technologies
 
-- Microsoft Office
-- Git & GitHub
-- Other tools used during lab tasks
+* Microsoft Office
+* Git \& GitHub
+* Other tools used during lab tasks
 
 
 
 **Submitted By:** Ayyan Naseer
-**Department of Computer Engineering**
-**UET Lahore**
+**Department of Computer Engineering
+University of Engineering \& technology,lahore**
+
