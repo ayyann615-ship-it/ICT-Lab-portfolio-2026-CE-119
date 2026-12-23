@@ -46,6 +46,11 @@ Snap (iv)
 ### Lab 08
 Snap (v)
 
+## Tools & Technologies
+
+- Microsoft Office
+- Git & GitHub
+- Other tools used during lab tasks
 
 
 
